@@ -5,7 +5,7 @@
 ## Как это работает
 - Экран читается через MediaProjection (VirtualDisplay + ImageReader)
 - Детект через OpenCV (HSV-маска по красному контуру врага)
-- Наведение через AccessibilityService (continuous stroke, палец не отпускается)
+- Наведение через AccessibilityService (continuous stroke, палец не отпускается).
 - Процесс игры не трогается — только картинка и тачи
 
 ## Сборка
